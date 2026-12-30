@@ -26,6 +26,11 @@
   </header>
 
   <main class="hero wrap">
+    <div class="confetti" aria-hidden="true">
+      <i class="dot-coral"></i><i class="plus"></i><i class="ring"></i><i class="square"></i>
+      <i class="plus coral"></i><i class="dot-leaf"></i><i class="ring coral"></i><i class="square coral"></i>
+    </div>
+
     <div class="copy">
       <p class="badge">
         <span class="badge-label">Coming Soon</span>
@@ -39,13 +44,35 @@
       <p class="soon">Coming Soon</p>
     </div>
 
+    <div class="stage">
+    <p class="bubble first">Hello there!</p>
+    <p class="bubble second">Saving you a seat</p>
+
     <!-- Isometric floor: four desks built, the fifth being drawn, a sixth planned -->
-    <svg class="floor" viewBox="-205 -8 610 362" role="img" aria-label="Isometric office floor: four desks built, a fifth under construction">
+    <svg class="floor" viewBox="-205 -70 610 424" role="img" aria-label="Isometric office floor: four desks built, a fifth under construction">
       <defs>
         <g id="desk">
           <path d="M0 0-61 35V85L0 50ZM-61 35l7 4V89l-7-4ZM104 60 43 95v50l61-35ZM43 95l-7-4v50l7 4Z"/>
           <path d="M-61 35 43 95 104 60v6L43 101-61 41Z"/>
           <path d="M0 0 104 60 43 95-61 35Z"/>
+        </g>
+        <g id="laptop">
+          <path class="metal" d="M-4-12 22 3 4 13-22-3Z"/>
+          <path class="screen" d="M-4-12 22 3v-24L-4-36Z"/>
+          <path class="glint" d="M2-24 16-16M2-18 10-13.5"/>
+        </g>
+        <g id="mug">
+          <path class="cup" d="M-7-14V0a7 3.5 0 0 0 14 0v-14Z"/>
+          <path class="handle" d="M7-11q8 1 0 8"/>
+          <ellipse class="coffee" cy="-14" rx="7" ry="3.5"/>
+          <path class="steam" d="M-2-21q-4-5 0-9t0-9"/>
+          <path class="steam late" d="M4-20q-4-5 0-9t0-9"/>
+        </g>
+        <g id="plant">
+          <g class="leaves">
+            <path d="M0-14C-2-27-12-31-20-28-18-18-10-13 0-14ZM0-14C2-29 12-35 21-32 20-20 10-13 0-14ZM0-14C-8-25-6-38 0-45 7-38 8-25 0-14Z"/>
+          </g>
+          <path class="pot" d="M-10-15h20L7 0H-7Z"/>
         </g>
       </defs>
       <path class="slab" d="M-191 120 190 340 381 230v10L190 350-191 130Z"/>
@@ -55,11 +82,20 @@
       <use class="desk" href="#desk" x="-61" y="35"/>
       <use class="desk" href="#desk" x="104" y="60"/>
       <use class="desk" href="#desk" x="43" y="95"/>
+      <use href="#laptop" x="24" y="48"/>
+      <use href="#plant" x="-52" y="84"/>
+      <use href="#mug" x="-18" y="92"/>
+      <use href="#mug" x="112" y="100"/>
+      <use href="#plant" x="150" y="112"/>
+      <use href="#laptop" x="62" y="144"/>
+      <g transform="translate(-138 134) scale(1.5)"><use href="#plant"/></g>
+      <g transform="translate(352 236) scale(1.2)"><use href="#plant"/></g>
       <g class="building" transform="translate(234 135)">
         <path class="top" pathLength="1" d="M0 0 104 60 43 95-61 35Z"/>
         <path pathLength="1" d="M-61 35V85M43 95v50M104 60v50"/>
       </g>
     </svg>
+    </div>
   </main>
 
   <footer class="foot wrap">
