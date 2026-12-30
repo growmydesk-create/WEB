@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="642 431 648 648">
+  <rect x="642" y="431" width="648" height="648" rx="120" fill="#0E1118"/>
+  <g fill="none" stroke="#FAF9F6" stroke-width="30" stroke-linejoin="round">
+    <path d="M996 563 1232 441V941L996 1068Z"/>
+    <path d="M954 710 892 694 700 791V1005L899 899"/>
+    <path d="M700 796 996 868"/>
+    <path d="M1042 734 1178 772 996 868"/>
+  </g>
+</svg>
